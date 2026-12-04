@@ -1023,7 +1023,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 39,
-   "gagnees": 16,
+   "gagnees": 17,
    "moyenne": 7.8,
    "statut": "officiel"
   },
@@ -3353,7 +3353,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 16,
-   "gagnees": 6,
+   "gagnees": 5,
    "moyenne": 3.2,
    "statut": "officiel"
   },
@@ -3463,7 +3463,7 @@
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 121,
-   "gagnees": 69,
+   "gagnees": 70,
    "moyenne": 24.2,
    "statut": "ailier_centre"
   },
@@ -3533,7 +3533,7 @@
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 42,
-   "gagnees": 13,
+   "gagnees": 12,
    "moyenne": 8.4,
    "statut": "ailier_centre"
   },
