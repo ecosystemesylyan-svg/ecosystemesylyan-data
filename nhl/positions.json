@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-04",
+ "dernierMatch": "2026-12-05",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -42,9 +42,9 @@
    "equipe": "PIT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 108,
-   "gagnees": 65,
-   "moyenne": 21.6,
+   "misesAuJeu": 103,
+   "gagnees": 60,
+   "moyenne": 20.6,
    "statut": "officiel"
   },
   "8473419": {
@@ -132,9 +132,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 92,
-   "gagnees": 44,
-   "moyenne": 18.4,
+   "misesAuJeu": 77,
+   "gagnees": 37,
+   "moyenne": 15.4,
    "statut": "officiel"
   },
   "8474189": {
@@ -143,7 +143,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 30,
-   "gagnees": 18,
+   "gagnees": 16,
    "moyenne": 6.0,
    "statut": "officiel"
   },
@@ -152,9 +152,9 @@
    "equipe": "NSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 28,
-   "gagnees": 15,
-   "moyenne": 5.6,
+   "misesAuJeu": 27,
+   "gagnees": 12,
+   "moyenne": 5.4,
    "statut": "officiel"
   },
   "8474586": {
@@ -182,9 +182,9 @@
    "equipe": "NSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 57,
+   "misesAuJeu": 53,
    "gagnees": 24,
-   "moyenne": 11.4,
+   "moyenne": 10.6,
    "statut": "officiel"
   },
   "8475166": {
@@ -342,9 +342,9 @@
    "equipe": "CBJ",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 42,
-   "gagnees": 14,
-   "moyenne": 8.4,
+   "misesAuJeu": 48,
+   "gagnees": 18,
+   "moyenne": 9.6,
    "statut": "officiel"
   },
   "8475752": {
@@ -493,7 +493,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 28,
-   "gagnees": 17,
+   "gagnees": 18,
    "moyenne": 5.6,
    "statut": "officiel"
   },
@@ -552,9 +552,9 @@
    "equipe": "WSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 60,
-   "gagnees": 32,
-   "moyenne": 12.0,
+   "misesAuJeu": 64,
+   "gagnees": 34,
+   "moyenne": 12.8,
    "statut": "officiel"
   },
   "8476448": {
@@ -602,9 +602,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 34,
-   "gagnees": 12,
-   "moyenne": 6.8,
+   "misesAuJeu": 15,
+   "gagnees": 6,
+   "moyenne": 3.0,
    "statut": "officiel"
   },
   "8476459": {
@@ -662,9 +662,9 @@
    "equipe": "NJD",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 3,
-   "gagnees": 1,
-   "moyenne": 0.6,
+   "misesAuJeu": 5,
+   "gagnees": 2,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8476479": {
@@ -672,9 +672,9 @@
    "equipe": "MTL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 46,
+   "misesAuJeu": 43,
    "gagnees": 29,
-   "moyenne": 9.2,
+   "moyenne": 8.6,
    "statut": "officiel"
   },
   "8476480": {
@@ -692,9 +692,9 @@
    "equipe": "PIT",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 2,
    "gagnees": 1,
-   "moyenne": 0.2,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8476539": {
@@ -872,9 +872,9 @@
    "equipe": "MTL",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 0,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8477015": {
@@ -882,9 +882,9 @@
    "equipe": "NJD",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
-   "gagnees": 1,
-   "moyenne": 0.2,
+   "misesAuJeu": 0,
+   "gagnees": 0,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8477021": {
@@ -892,9 +892,9 @@
    "equipe": "NSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 53,
-   "gagnees": 25,
-   "moyenne": 10.6,
+   "misesAuJeu": 51,
+   "gagnees": 24,
+   "moyenne": 10.2,
    "statut": "officiel"
   },
   "8477070": {
@@ -962,9 +962,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 2,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.4,
    "statut": "centre_aile"
   },
   "8477416": {
@@ -992,9 +992,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 76,
-   "gagnees": 41,
-   "moyenne": 15.2,
+   "misesAuJeu": 81,
+   "gagnees": 45,
+   "moyenne": 16.2,
    "statut": "officiel"
   },
   "8477444": {
@@ -1042,9 +1042,9 @@
    "equipe": "DET",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 38,
-   "gagnees": 18,
-   "moyenne": 7.6,
+   "misesAuJeu": 39,
+   "gagnees": 17,
+   "moyenne": 7.8,
    "statut": "ailier_centre"
   },
   "8477476": {
@@ -1092,9 +1092,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 102,
-   "gagnees": 58,
-   "moyenne": 20.4,
+   "misesAuJeu": 100,
+   "gagnees": 52,
+   "moyenne": 20.0,
    "statut": "officiel"
   },
   "8477496": {
@@ -1112,9 +1112,9 @@
    "equipe": "CBJ",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 44,
-   "gagnees": 26,
-   "moyenne": 8.8,
+   "misesAuJeu": 38,
+   "gagnees": 25,
+   "moyenne": 7.6,
    "statut": "officiel"
   },
   "8477500": {
@@ -1132,9 +1132,9 @@
    "equipe": "CBJ",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8477505": {
@@ -1212,10 +1212,10 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 11,
+   "misesAuJeu": 8,
    "gagnees": 3,
-   "moyenne": 2.2,
-   "statut": "officiel"
+   "moyenne": 1.6,
+   "statut": "centre_aile"
   },
   "8477934": {
    "nom": "Leon Draisaitl",
@@ -1232,9 +1232,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 60,
-   "gagnees": 31,
-   "moyenne": 12.0,
+   "misesAuJeu": 57,
+   "gagnees": 28,
+   "moyenne": 11.4,
    "statut": "officiel"
   },
   "8477939": {
@@ -1272,9 +1272,9 @@
    "equipe": "MTL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 92,
-   "gagnees": 50,
-   "moyenne": 18.4,
+   "misesAuJeu": 85,
+   "gagnees": 45,
+   "moyenne": 17.0,
    "statut": "officiel"
   },
   "8477949": {
@@ -1282,9 +1282,9 @@
    "equipe": "WSH",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 14,
-   "gagnees": 4,
-   "moyenne": 2.8,
+   "misesAuJeu": 11,
+   "gagnees": 3,
+   "moyenne": 2.2,
    "statut": "officiel"
   },
   "8477951": {
@@ -1402,9 +1402,9 @@
    "equipe": "DET",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 2,
+   "misesAuJeu": 3,
    "gagnees": 0,
-   "moyenne": 0.4,
+   "moyenne": 0.6,
    "statut": "officiel"
   },
   "8478043": {
@@ -1482,9 +1482,9 @@
    "equipe": "MTL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 47,
-   "gagnees": 29,
-   "moyenne": 9.4,
+   "misesAuJeu": 46,
+   "gagnees": 27,
+   "moyenne": 9.2,
    "statut": "officiel"
   },
   "8478147": {
@@ -1542,9 +1542,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 74,
-   "gagnees": 32,
-   "moyenne": 14.8,
+   "misesAuJeu": 75,
+   "gagnees": 38,
+   "moyenne": 15.0,
    "statut": "officiel"
   },
   "8478402": {
@@ -1583,7 +1583,7 @@
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 7,
-   "gagnees": 3,
+   "gagnees": 5,
    "moyenne": 1.4,
    "statut": "officiel"
   },
@@ -1632,9 +1632,9 @@
    "equipe": "DET",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 0,
-   "gagnees": 0,
-   "moyenne": 0.0,
+   "misesAuJeu": 1,
+   "gagnees": 1,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8478438": {
@@ -1642,9 +1642,9 @@
    "equipe": "PIT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 4,
+   "misesAuJeu": 6,
    "gagnees": 2,
-   "moyenne": 0.8,
+   "moyenne": 1.2,
    "statut": "centre_aile"
   },
   "8478439": {
@@ -1662,9 +1662,9 @@
    "equipe": "WSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 63,
+   "misesAuJeu": 62,
    "gagnees": 26,
-   "moyenne": 12.6,
+   "moyenne": 12.4,
    "statut": "officiel"
   },
   "8478444": {
@@ -1732,9 +1732,9 @@
    "equipe": "WSH",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 2,
+   "misesAuJeu": 4,
    "gagnees": 1,
-   "moyenne": 0.4,
+   "moyenne": 0.8,
    "statut": "officiel"
   },
   "8478472": {
@@ -1812,9 +1812,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 38,
-   "gagnees": 14,
-   "moyenne": 7.6,
+   "misesAuJeu": 34,
+   "gagnees": 12,
+   "moyenne": 6.8,
    "statut": "officiel"
   },
   "8478550": {
@@ -1962,9 +1962,9 @@
    "equipe": "DET",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 4,
+   "misesAuJeu": 3,
    "gagnees": 2,
-   "moyenne": 0.8,
+   "moyenne": 0.6,
    "statut": "officiel"
   },
   "8479343": {
@@ -2062,9 +2062,9 @@
    "equipe": "WSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 76,
-   "gagnees": 41,
-   "moyenne": 15.2,
+   "misesAuJeu": 73,
+   "gagnees": 37,
+   "moyenne": 14.6,
    "statut": "officiel"
   },
   "8479407": {
@@ -2102,9 +2102,9 @@
    "equipe": "NSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 4,
    "gagnees": 1,
-   "moyenne": 0.6,
+   "moyenne": 0.8,
    "statut": "centre_aile"
   },
   "8479542": {
@@ -2152,9 +2152,9 @@
    "equipe": "BOS",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 1,
-   "gagnees": 1,
-   "moyenne": 0.2,
+   "misesAuJeu": 2,
+   "gagnees": 2,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8479671": {
@@ -2232,9 +2232,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 19,
-   "gagnees": 9,
-   "moyenne": 3.8,
+   "misesAuJeu": 18,
+   "gagnees": 7,
+   "moyenne": 3.6,
    "statut": "officiel"
   },
   "8479992": {
@@ -2252,9 +2252,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 50,
-   "gagnees": 34,
-   "moyenne": 10.0,
+   "misesAuJeu": 55,
+   "gagnees": 36,
+   "moyenne": 11.0,
    "statut": "officiel"
   },
   "8479999": {
@@ -2262,9 +2262,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 5,
-   "gagnees": 3,
-   "moyenne": 1.0,
+   "misesAuJeu": 8,
+   "gagnees": 5,
+   "moyenne": 1.6,
    "statut": "centre_aile"
   },
   "8480002": {
@@ -2272,9 +2272,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 86,
-   "gagnees": 48,
-   "moyenne": 17.2,
+   "misesAuJeu": 95,
+   "gagnees": 55,
+   "moyenne": 19.0,
    "statut": "officiel"
   },
   "8480003": {
@@ -2342,9 +2342,9 @@
    "equipe": "MTL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 58,
-   "gagnees": 29,
-   "moyenne": 11.6,
+   "misesAuJeu": 52,
+   "gagnees": 24,
+   "moyenne": 10.4,
    "statut": "officiel"
   },
   "8480021": {
@@ -2382,9 +2382,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 58,
-   "gagnees": 36,
-   "moyenne": 11.6,
+   "misesAuJeu": 68,
+   "gagnees": 42,
+   "moyenne": 13.6,
    "statut": "officiel"
   },
   "8480029": {
@@ -2462,9 +2462,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 6,
+   "misesAuJeu": 5,
    "gagnees": 1,
-   "moyenne": 1.2,
+   "moyenne": 1.0,
    "statut": "centre_aile"
   },
   "8480188": {
@@ -2552,9 +2552,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 28,
-   "gagnees": 13,
-   "moyenne": 5.6,
+   "misesAuJeu": 25,
+   "gagnees": 9,
+   "moyenne": 5.0,
    "statut": "officiel"
   },
   "8480448": {
@@ -2602,9 +2602,9 @@
    "equipe": "CGY",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 0,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8480801": {
@@ -2612,9 +2612,9 @@
    "equipe": "FLA",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 20,
-   "gagnees": 12,
-   "moyenne": 4.0,
+   "misesAuJeu": 19,
+   "gagnees": 11,
+   "moyenne": 3.8,
    "statut": "officiel"
   },
   "8480802": {
@@ -2632,9 +2632,9 @@
    "equipe": "CBJ",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 11,
-   "gagnees": 4,
-   "moyenne": 2.2,
+   "misesAuJeu": 10,
+   "gagnees": 5,
+   "moyenne": 2.0,
    "statut": "officiel"
   },
   "8480813": {
@@ -2672,9 +2672,9 @@
    "equipe": "NSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 64,
-   "gagnees": 36,
-   "moyenne": 12.8,
+   "misesAuJeu": 70,
+   "gagnees": 40,
+   "moyenne": 14.0,
    "statut": "officiel"
   },
   "8480840": {
@@ -2762,9 +2762,9 @@
    "equipe": "PIT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 0,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.0,
    "statut": "centre_aile"
   },
   "8480995": {
@@ -2802,9 +2802,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 51,
-   "gagnees": 23,
-   "moyenne": 10.2,
+   "misesAuJeu": 59,
+   "gagnees": 26,
+   "moyenne": 11.8,
    "statut": "officiel"
   },
   "8481032": {
@@ -2832,9 +2832,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 2,
    "gagnees": 2,
-   "moyenne": 0.6,
+   "moyenne": 0.4,
    "statut": "centre_aile"
   },
   "8481077": {
@@ -2902,9 +2902,9 @@
    "equipe": "PIT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 45,
-   "gagnees": 24,
-   "moyenne": 9.0,
+   "misesAuJeu": 42,
+   "gagnees": 17,
+   "moyenne": 8.4,
    "statut": "officiel"
   },
   "8481517": {
@@ -2932,9 +2932,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 36,
-   "gagnees": 14,
-   "moyenne": 7.2,
+   "misesAuJeu": 29,
+   "gagnees": 13,
+   "moyenne": 5.8,
    "statut": "officiel"
   },
   "8481528": {
@@ -3052,9 +3052,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 48,
-   "gagnees": 21,
-   "moyenne": 9.6,
+   "misesAuJeu": 53,
+   "gagnees": 24,
+   "moyenne": 10.6,
    "statut": "officiel"
   },
   "8481577": {
@@ -3133,7 +3133,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 27,
-   "gagnees": 14,
+   "gagnees": 15,
    "moyenne": 5.4,
    "statut": "officiel"
   },
@@ -3172,9 +3172,9 @@
    "equipe": "WSH",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 4,
-   "gagnees": 3,
-   "moyenne": 0.8,
+   "misesAuJeu": 3,
+   "gagnees": 2,
+   "moyenne": 0.6,
    "statut": "officiel"
   },
   "8481711": {
@@ -3212,9 +3212,9 @@
    "equipe": "NJD",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
-   "gagnees": 1,
-   "moyenne": 0.2,
+   "misesAuJeu": 4,
+   "gagnees": 3,
+   "moyenne": 0.8,
    "statut": "officiel"
   },
   "8481725": {
@@ -3232,9 +3232,9 @@
    "equipe": "NSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 2,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.4,
+   "moyenne": 0.2,
    "statut": "centre_aile"
   },
   "8481732": {
@@ -3362,9 +3362,9 @@
    "equipe": "WSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 16,
-   "gagnees": 5,
-   "moyenne": 3.2,
+   "misesAuJeu": 15,
+   "gagnees": 4,
+   "moyenne": 3.0,
    "statut": "officiel"
   },
   "8482089": {
@@ -3432,9 +3432,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 68,
-   "gagnees": 37,
-   "moyenne": 13.6,
+   "misesAuJeu": 60,
+   "gagnees": 34,
+   "moyenne": 12.0,
    "statut": "officiel"
   },
   "8482116": {
@@ -3522,9 +3522,9 @@
    "equipe": "PIT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 51,
-   "gagnees": 26,
-   "moyenne": 10.2,
+   "misesAuJeu": 48,
+   "gagnees": 23,
+   "moyenne": 9.6,
    "statut": "officiel"
   },
   "8482149": {
@@ -3592,9 +3592,9 @@
    "equipe": "BOS",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 2,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8482177": {
@@ -3616,6 +3616,16 @@
    "gagnees": 0,
    "moyenne": 1.0,
    "statut": "centre_aile"
+  },
+  "8482209": {
+   "nom": "Rory Kerins",
+   "equipe": "CGY",
+   "pos": "C",
+   "matchs": 1,
+   "misesAuJeu": 2,
+   "gagnees": 1,
+   "moyenne": 2.0,
+   "statut": "officiel"
   },
   "8482213": {
    "nom": "Riley Duran",
@@ -3822,10 +3832,10 @@
    "equipe": "CBJ",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 13,
-   "gagnees": 4,
-   "moyenne": 2.6,
-   "statut": "officiel"
+   "misesAuJeu": 9,
+   "gagnees": 3,
+   "moyenne": 1.8,
+   "statut": "centre_aile"
   },
   "8482713": {
    "nom": "Mackie Samoskevich",
@@ -3842,9 +3852,9 @@
    "equipe": "CBJ",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 2,
-   "gagnees": 0,
-   "moyenne": 0.4,
+   "misesAuJeu": 4,
+   "gagnees": 1,
+   "moyenne": 0.8,
    "statut": "officiel"
   },
   "8482726": {
@@ -3923,7 +3933,7 @@
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 4,
-   "gagnees": 2,
+   "gagnees": 3,
    "moyenne": 0.8,
    "statut": "officiel"
   },
@@ -3962,9 +3972,9 @@
    "equipe": "MTL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 15,
-   "gagnees": 4,
-   "moyenne": 3.0,
+   "misesAuJeu": 17,
+   "gagnees": 5,
+   "moyenne": 3.4,
    "statut": "officiel"
   },
   "8482784": {
@@ -4082,9 +4092,9 @@
    "equipe": "MTL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 0,
-   "gagnees": 0,
-   "moyenne": 0.0,
+   "misesAuJeu": 3,
+   "gagnees": 2,
+   "moyenne": 0.6,
    "statut": "centre_aile"
   },
   "8483428": {
@@ -4112,9 +4122,9 @@
    "equipe": "CBJ",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 41,
+   "misesAuJeu": 42,
    "gagnees": 21,
-   "moyenne": 8.2,
+   "moyenne": 8.4,
    "statut": "officiel"
   },
   "8483433": {
@@ -4192,10 +4202,10 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 8,
-   "gagnees": 4,
-   "moyenne": 1.6,
-   "statut": "centre_aile"
+   "misesAuJeu": 17,
+   "gagnees": 7,
+   "moyenne": 3.4,
+   "statut": "officiel"
   },
   "8483468": {
    "nom": "Jiri Kulich",
@@ -4262,9 +4272,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 60,
-   "gagnees": 37,
-   "moyenne": 12.0,
+   "misesAuJeu": 65,
+   "gagnees": 38,
+   "moyenne": 13.0,
    "statut": "officiel"
   },
   "8483491": {
@@ -4322,9 +4332,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 21,
-   "gagnees": 10,
-   "moyenne": 4.2,
+   "misesAuJeu": 29,
+   "gagnees": 16,
+   "moyenne": 5.8,
    "statut": "officiel"
   },
   "8483513": {
@@ -4372,9 +4382,9 @@
    "equipe": "NSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 53,
+   "misesAuJeu": 55,
    "gagnees": 27,
-   "moyenne": 10.6,
+   "moyenne": 11.0,
    "statut": "officiel"
   },
   "8483525": {
@@ -4421,7 +4431,7 @@
    "nom": "Ethen Frank",
    "equipe": "WSH",
    "pos": "R",
-   "matchs": 2,
+   "matchs": 3,
    "misesAuJeu": 0,
    "gagnees": 0,
    "moyenne": 0.0,
@@ -4513,7 +4523,7 @@
    "pos": "L",
    "matchs": 5,
    "misesAuJeu": 3,
-   "gagnees": 1,
+   "gagnees": 2,
    "moyenne": 0.6,
    "statut": "officiel"
   },
@@ -4541,10 +4551,10 @@
    "nom": "Atley Calvert",
    "equipe": "PIT",
    "pos": "C",
-   "matchs": 4,
-   "misesAuJeu": 21,
-   "gagnees": 11,
-   "moyenne": 5.25,
+   "matchs": 5,
+   "misesAuJeu": 26,
+   "gagnees": 14,
+   "moyenne": 5.2,
    "statut": "officiel"
   },
   "8483890": {
@@ -4622,9 +4632,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 39,
-   "gagnees": 21,
-   "moyenne": 7.8,
+   "misesAuJeu": 41,
+   "gagnees": 23,
+   "moyenne": 8.2,
    "statut": "officiel"
   },
   "8484158": {
@@ -4642,9 +4652,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 11,
-   "gagnees": 4,
-   "moyenne": 2.2,
+   "misesAuJeu": 20,
+   "gagnees": 9,
+   "moyenne": 4.0,
    "statut": "officiel"
   },
   "8484164": {
@@ -4662,9 +4672,9 @@
    "equipe": "CBJ",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 74,
-   "gagnees": 40,
-   "moyenne": 14.8,
+   "misesAuJeu": 66,
+   "gagnees": 35,
+   "moyenne": 13.2,
    "statut": "officiel"
   },
   "8484177": {
@@ -4872,9 +4882,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 46,
-   "gagnees": 24,
-   "moyenne": 9.2,
+   "misesAuJeu": 42,
+   "gagnees": 22,
+   "moyenne": 8.4,
    "statut": "officiel"
   },
   "8484509": {
@@ -4992,9 +5002,9 @@
    "equipe": "CGY",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 2,
    "gagnees": 1,
-   "moyenne": 0.6,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8484901": {
@@ -5041,7 +5051,7 @@
    "nom": "Ivan Demidov",
    "equipe": "MTL",
    "pos": "R",
-   "matchs": 4,
+   "matchs": 5,
    "misesAuJeu": 0,
    "gagnees": 0,
    "moyenne": 0.0,
@@ -5062,9 +5072,9 @@
    "equipe": "WSH",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 47,
-   "gagnees": 17,
-   "moyenne": 9.4,
+   "misesAuJeu": 44,
+   "gagnees": 20,
+   "moyenne": 8.8,
    "statut": "ailier_centre"
   },
   "8485388": {
@@ -5133,7 +5143,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 53,
-   "gagnees": 34,
+   "gagnees": 31,
    "moyenne": 10.6,
    "statut": "officiel"
   },
@@ -5142,9 +5152,9 @@
    "equipe": "CBJ",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 33,
-   "gagnees": 13,
-   "moyenne": 6.6,
+   "misesAuJeu": 27,
+   "gagnees": 9,
+   "moyenne": 5.4,
    "statut": "officiel"
   },
   "8485512": {
