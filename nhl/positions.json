@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-05",
+ "dernierMatch": "2026-12-06",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -33,7 +33,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 2,
-   "gagnees": 1,
+   "gagnees": 0,
    "moyenne": 0.4,
    "statut": "centre_aile"
   },
@@ -42,9 +42,9 @@
    "equipe": "PIT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 103,
-   "gagnees": 60,
-   "moyenne": 20.6,
+   "misesAuJeu": 93,
+   "gagnees": 57,
+   "moyenne": 18.6,
    "statut": "officiel"
   },
   "8473419": {
@@ -332,9 +332,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 4,
-   "gagnees": 1,
-   "moyenne": 0.8,
+   "misesAuJeu": 3,
+   "gagnees": 0,
+   "moyenne": 0.6,
    "statut": "centre_aile"
   },
   "8475745": {
@@ -712,9 +712,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 4,
-   "gagnees": 3,
-   "moyenne": 0.8,
+   "misesAuJeu": 3,
+   "gagnees": 2,
+   "moyenne": 0.6,
    "statut": "centre_aile"
   },
   "8476822": {
@@ -1142,9 +1142,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 20,
-   "gagnees": 7,
-   "moyenne": 4.0,
+   "misesAuJeu": 28,
+   "gagnees": 11,
+   "moyenne": 5.6,
    "statut": "officiel"
   },
   "8477511": {
@@ -1642,9 +1642,9 @@
    "equipe": "PIT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 6,
-   "gagnees": 2,
-   "moyenne": 1.2,
+   "misesAuJeu": 9,
+   "gagnees": 4,
+   "moyenne": 1.8,
    "statut": "centre_aile"
   },
   "8478439": {
@@ -1882,9 +1882,9 @@
    "equipe": "SJS",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 20,
-   "gagnees": 12,
-   "moyenne": 4.0,
+   "misesAuJeu": 14,
+   "gagnees": 9,
+   "moyenne": 2.8,
    "statut": "officiel"
   },
   "8478891": {
@@ -2582,9 +2582,9 @@
    "equipe": "SJS",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 0,
-   "gagnees": 0,
-   "moyenne": 0.0,
+   "misesAuJeu": 1,
+   "gagnees": 1,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8480762": {
@@ -2702,9 +2702,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 49,
-   "gagnees": 26,
-   "moyenne": 9.8,
+   "misesAuJeu": 40,
+   "gagnees": 24,
+   "moyenne": 8.0,
    "statut": "officiel"
   },
   "8480849": {
@@ -2902,9 +2902,9 @@
    "equipe": "PIT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 42,
-   "gagnees": 17,
-   "moyenne": 8.4,
+   "misesAuJeu": 43,
+   "gagnees": 21,
+   "moyenne": 8.6,
    "statut": "officiel"
   },
   "8481517": {
@@ -3952,9 +3952,9 @@
    "equipe": "PIT",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 4,
+   "misesAuJeu": 5,
    "gagnees": 3,
-   "moyenne": 0.8,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8482765": {
@@ -4271,20 +4271,20 @@
    "nom": "Cam Lund",
    "equipe": "SJS",
    "pos": "C",
-   "matchs": 2,
-   "misesAuJeu": 1,
+   "matchs": 3,
+   "misesAuJeu": 3,
    "gagnees": 1,
-   "moyenne": 0.5,
-   "statut": "officiel"
+   "moyenne": 1.0,
+   "statut": "centre_aile"
   },
   "8483487": {
    "nom": "Rutger McGroarty",
    "equipe": "PIT",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8483489": {
@@ -4573,7 +4573,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 26,
-   "gagnees": 14,
+   "gagnees": 13,
    "moyenne": 5.2,
    "statut": "officiel"
   },
@@ -4792,9 +4792,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 2,
+   "misesAuJeu": 4,
    "gagnees": 0,
-   "moyenne": 0.4,
+   "moyenne": 0.8,
    "statut": "centre_aile"
   },
   "8484230": {
@@ -4982,9 +4982,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 99,
-   "gagnees": 44,
-   "moyenne": 19.8,
+   "misesAuJeu": 97,
+   "gagnees": 45,
+   "moyenne": 19.4,
    "statut": "officiel"
   },
   "8484803": {
@@ -5043,7 +5043,7 @@
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 21,
-   "gagnees": 12,
+   "gagnees": 11,
    "moyenne": 4.2,
    "statut": "officiel"
   },
@@ -5142,9 +5142,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 66,
-   "gagnees": 30,
-   "moyenne": 13.2,
+   "misesAuJeu": 61,
+   "gagnees": 29,
+   "moyenne": 12.2,
    "statut": "officiel"
   },
   "8485406": {
@@ -5162,9 +5162,9 @@
    "equipe": "PIT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 53,
-   "gagnees": 31,
-   "moyenne": 10.6,
+   "misesAuJeu": 51,
+   "gagnees": 29,
+   "moyenne": 10.2,
    "statut": "officiel"
   },
   "8485469": {
