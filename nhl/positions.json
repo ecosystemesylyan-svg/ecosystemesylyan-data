@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-08",
+ "dernierMatch": "2026-12-09",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -102,9 +102,9 @@
    "equipe": "DAL",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 11,
+   "misesAuJeu": 10,
    "gagnees": 5,
-   "moyenne": 2.2,
+   "moyenne": 2.0,
    "statut": "officiel"
   },
   "8474102": {
@@ -193,7 +193,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 53,
-   "gagnees": 25,
+   "gagnees": 26,
    "moyenne": 10.6,
    "statut": "officiel"
   },
@@ -272,9 +272,9 @@
    "equipe": "LAK",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 72,
-   "gagnees": 37,
-   "moyenne": 14.4,
+   "misesAuJeu": 67,
+   "gagnees": 28,
+   "moyenne": 13.4,
    "statut": "ailier_centre"
   },
   "8475314": {
@@ -312,9 +312,9 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 5,
+   "misesAuJeu": 6,
    "gagnees": 2,
-   "moyenne": 1.0,
+   "moyenne": 1.2,
    "statut": "officiel"
   },
   "8475722": {
@@ -332,9 +332,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 2,
-   "gagnees": 1,
-   "moyenne": 0.4,
+   "misesAuJeu": 5,
+   "gagnees": 2,
+   "moyenne": 1.0,
    "statut": "centre_aile"
   },
   "8475745": {
@@ -412,9 +412,9 @@
    "equipe": "DAL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 29,
-   "gagnees": 15,
-   "moyenne": 5.8,
+   "misesAuJeu": 26,
+   "gagnees": 12,
+   "moyenne": 5.2,
    "statut": "officiel"
   },
   "8475798": {
@@ -662,9 +662,9 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 9,
+   "misesAuJeu": 10,
    "gagnees": 4,
-   "moyenne": 1.8,
+   "moyenne": 2.0,
    "statut": "officiel"
   },
   "8476474": {
@@ -672,9 +672,9 @@
    "equipe": "NJD",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 12,
+   "misesAuJeu": 11,
    "gagnees": 3,
-   "moyenne": 2.4,
+   "moyenne": 2.2,
    "statut": "officiel"
   },
   "8476479": {
@@ -722,9 +722,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 2,
    "gagnees": 1,
-   "moyenne": 0.2,
+   "moyenne": 0.4,
    "statut": "centre_aile"
   },
   "8476822": {
@@ -752,9 +752,9 @@
    "equipe": "LAK",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 41,
-   "gagnees": 22,
-   "moyenne": 8.2,
+   "misesAuJeu": 42,
+   "gagnees": 23,
+   "moyenne": 8.4,
    "statut": "officiel"
   },
   "8476873": {
@@ -852,9 +852,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 60,
-   "gagnees": 36,
-   "moyenne": 12.0,
+   "misesAuJeu": 62,
+   "gagnees": 39,
+   "moyenne": 12.4,
    "statut": "officiel"
   },
   "8476927": {
@@ -862,9 +862,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 37,
+   "misesAuJeu": 34,
    "gagnees": 20,
-   "moyenne": 7.4,
+   "moyenne": 6.8,
    "statut": "officiel"
   },
   "8476952": {
@@ -1002,9 +1002,9 @@
    "equipe": "TOR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 18,
-   "gagnees": 10,
-   "moyenne": 3.6,
+   "misesAuJeu": 17,
+   "gagnees": 8,
+   "moyenne": 3.4,
    "statut": "officiel"
   },
   "8477429": {
@@ -1012,9 +1012,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 81,
+   "misesAuJeu": 82,
    "gagnees": 45,
-   "moyenne": 16.2,
+   "moyenne": 16.4,
    "statut": "officiel"
   },
   "8477444": {
@@ -1062,9 +1062,9 @@
    "equipe": "DET",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 39,
-   "gagnees": 17,
-   "moyenne": 7.8,
+   "misesAuJeu": 45,
+   "gagnees": 22,
+   "moyenne": 9.0,
    "statut": "ailier_centre"
   },
   "8477476": {
@@ -1162,9 +1162,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 47,
-   "gagnees": 19,
-   "moyenne": 9.4,
+   "misesAuJeu": 60,
+   "gagnees": 26,
+   "moyenne": 12.0,
    "statut": "officiel"
   },
   "8477511": {
@@ -1262,9 +1262,9 @@
    "equipe": "TOR",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 2,
+   "misesAuJeu": 1,
    "gagnees": 1,
-   "moyenne": 0.4,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8477940": {
@@ -1352,10 +1352,10 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 26,
-   "gagnees": 9,
-   "moyenne": 5.2,
-   "statut": "ailier_centre"
+   "misesAuJeu": 24,
+   "gagnees": 8,
+   "moyenne": 4.8,
+   "statut": "officiel"
   },
   "8477964": {
    "nom": "Ivan Barbashev",
@@ -1422,9 +1422,9 @@
    "equipe": "DET",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 4,
    "gagnees": 0,
-   "moyenne": 0.6,
+   "moyenne": 0.8,
    "statut": "officiel"
   },
   "8478043": {
@@ -1462,9 +1462,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 0,
-   "gagnees": 0,
-   "moyenne": 0.0,
+   "misesAuJeu": 1,
+   "gagnees": 1,
+   "moyenne": 0.2,
    "statut": "centre_aile"
   },
   "8478104": {
@@ -1612,9 +1612,9 @@
    "equipe": "DAL",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 6,
+   "misesAuJeu": 5,
    "gagnees": 1,
-   "moyenne": 1.2,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8478421": {
@@ -1722,9 +1722,9 @@
    "equipe": "DAL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 53,
-   "gagnees": 25,
-   "moyenne": 10.6,
+   "misesAuJeu": 44,
+   "gagnees": 21,
+   "moyenne": 8.8,
    "statut": "officiel"
   },
   "8478458": {
@@ -1732,9 +1732,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 4,
-   "gagnees": 3,
-   "moyenne": 0.8,
+   "misesAuJeu": 2,
+   "gagnees": 2,
+   "moyenne": 0.4,
    "statut": "centre_aile"
   },
   "8478462": {
@@ -1962,9 +1962,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 72,
+   "misesAuJeu": 71,
    "gagnees": 39,
-   "moyenne": 14.4,
+   "moyenne": 14.2,
    "statut": "officiel"
   },
   "8479336": {
@@ -1982,9 +1982,9 @@
    "equipe": "DET",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 4,
    "gagnees": 2,
-   "moyenne": 0.6,
+   "moyenne": 0.8,
    "statut": "officiel"
   },
   "8479343": {
@@ -2012,9 +2012,9 @@
    "equipe": "DAL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 23,
+   "misesAuJeu": 26,
    "gagnees": 11,
-   "moyenne": 4.6,
+   "moyenne": 5.2,
    "statut": "officiel"
   },
   "8479353": {
@@ -2041,7 +2041,7 @@
    "nom": "Riley Tufte",
    "equipe": "NJD",
    "pos": "L",
-   "matchs": 1,
+   "matchs": 2,
    "misesAuJeu": 0,
    "gagnees": 0,
    "moyenne": 0.0,
@@ -2122,9 +2122,9 @@
    "equipe": "TOR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 2,
-   "gagnees": 1,
-   "moyenne": 0.4,
+   "misesAuJeu": 1,
+   "gagnees": 0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8479525": {
@@ -2302,9 +2302,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 94,
-   "gagnees": 54,
-   "moyenne": 18.8,
+   "misesAuJeu": 100,
+   "gagnees": 58,
+   "moyenne": 20.0,
    "statut": "officiel"
   },
   "8480003": {
@@ -2312,10 +2312,10 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 9,
-   "gagnees": 4,
-   "moyenne": 1.8,
-   "statut": "centre_aile"
+   "misesAuJeu": 14,
+   "gagnees": 6,
+   "moyenne": 2.8,
+   "statut": "officiel"
   },
   "8480007": {
    "nom": "Jonas Rondbjerg",
@@ -2712,10 +2712,10 @@
    "equipe": "DAL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 7,
-   "gagnees": 4,
-   "moyenne": 1.4,
-   "statut": "centre_aile"
+   "misesAuJeu": 14,
+   "gagnees": 6,
+   "moyenne": 2.8,
+   "statut": "officiel"
   },
   "8480842": {
    "nom": "Filip Hallander",
@@ -2782,9 +2782,9 @@
    "equipe": "TOR",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 3,
-   "gagnees": 0,
-   "moyenne": 0.6,
+   "misesAuJeu": 5,
+   "gagnees": 1,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8480980": {
@@ -2962,9 +2962,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 29,
-   "gagnees": 13,
-   "moyenne": 5.8,
+   "misesAuJeu": 33,
+   "gagnees": 16,
+   "moyenne": 6.6,
    "statut": "officiel"
   },
   "8481528": {
@@ -3082,9 +3082,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 56,
-   "gagnees": 26,
-   "moyenne": 11.2,
+   "misesAuJeu": 57,
+   "gagnees": 28,
+   "moyenne": 11.4,
    "statut": "officiel"
   },
   "8481577": {
@@ -3192,9 +3192,9 @@
    "equipe": "DAL",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 2,
    "gagnees": 0,
-   "moyenne": 0.6,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8481655": {
@@ -3252,9 +3252,9 @@
    "equipe": "NJD",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 5,
+   "misesAuJeu": 7,
    "gagnees": 3,
-   "moyenne": 1.0,
+   "moyenne": 1.4,
    "statut": "officiel"
   },
   "8481725": {
@@ -3512,9 +3512,9 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 116,
-   "gagnees": 67,
-   "moyenne": 23.2,
+   "misesAuJeu": 113,
+   "gagnees": 59,
+   "moyenne": 22.6,
    "statut": "ailier_centre"
   },
   "8482125": {
@@ -3582,9 +3582,9 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 40,
-   "gagnees": 16,
-   "moyenne": 8.0,
+   "misesAuJeu": 46,
+   "gagnees": 22,
+   "moyenne": 9.2,
    "statut": "ailier_centre"
   },
   "8482157": {
@@ -3932,9 +3932,9 @@
    "equipe": "DAL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 50,
+   "misesAuJeu": 49,
    "gagnees": 27,
-   "moyenne": 10.0,
+   "moyenne": 9.8,
    "statut": "officiel"
   },
   "8482742": {
@@ -4072,9 +4072,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 30,
-   "gagnees": 17,
-   "moyenne": 6.0,
+   "misesAuJeu": 32,
+   "gagnees": 19,
+   "moyenne": 6.4,
    "statut": "officiel"
   },
   "8482874": {
@@ -4135,6 +4135,16 @@
    "misesAuJeu": 0,
    "gagnees": 0,
    "moyenne": 0.0,
+   "statut": "officiel"
+  },
+  "8483397": {
+   "nom": "Marc McLaughlin",
+   "equipe": "NJD",
+   "pos": "C",
+   "matchs": 1,
+   "misesAuJeu": 13,
+   "gagnees": 7,
+   "moyenne": 13.0,
    "statut": "officiel"
   },
   "8483406": {
@@ -4262,9 +4272,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 17,
-   "gagnees": 7,
-   "moyenne": 3.4,
+   "misesAuJeu": 19,
+   "gagnees": 9,
+   "moyenne": 3.8,
    "statut": "officiel"
   },
   "8483468": {
@@ -4311,10 +4321,10 @@
    "nom": "Cam Lund",
    "equipe": "SJS",
    "pos": "C",
-   "matchs": 4,
+   "matchs": 5,
    "misesAuJeu": 3,
    "gagnees": 1,
-   "moyenne": 0.75,
+   "moyenne": 0.6,
    "statut": "centre_aile"
   },
   "8483487": {
@@ -4712,9 +4722,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 20,
-   "gagnees": 9,
-   "moyenne": 4.0,
+   "misesAuJeu": 24,
+   "gagnees": 10,
+   "moyenne": 4.8,
    "statut": "officiel"
   },
   "8484164": {
@@ -4832,9 +4842,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 7,
+   "misesAuJeu": 5,
    "gagnees": 1,
-   "moyenne": 1.4,
+   "moyenne": 1.0,
    "statut": "centre_aile"
   },
   "8484230": {
@@ -4952,9 +4962,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 42,
-   "gagnees": 22,
-   "moyenne": 8.4,
+   "misesAuJeu": 36,
+   "gagnees": 20,
+   "moyenne": 7.2,
    "statut": "officiel"
   },
   "8484509": {
@@ -5032,9 +5042,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 99,
-   "gagnees": 46,
-   "moyenne": 19.8,
+   "misesAuJeu": 98,
+   "gagnees": 50,
+   "moyenne": 19.6,
    "statut": "officiel"
   },
   "8484803": {
@@ -5062,9 +5072,19 @@
    "equipe": "DAL",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 42,
+   "misesAuJeu": 44,
    "gagnees": 28,
-   "moyenne": 8.4,
+   "moyenne": 8.8,
+   "statut": "officiel"
+  },
+  "8484834": {
+   "nom": "Ben Steeves",
+   "equipe": "NJD",
+   "pos": "L",
+   "matchs": 1,
+   "misesAuJeu": 0,
+   "gagnees": 0,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8484860": {
@@ -5092,9 +5112,9 @@
    "equipe": "SJS",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 18,
-   "gagnees": 9,
-   "moyenne": 3.6,
+   "misesAuJeu": 15,
+   "gagnees": 7,
+   "moyenne": 3.0,
    "statut": "officiel"
   },
   "8484938": {
@@ -5102,9 +5122,9 @@
    "equipe": "DAL",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 47,
-   "gagnees": 28,
-   "moyenne": 9.4,
+   "misesAuJeu": 50,
+   "gagnees": 31,
+   "moyenne": 10.0,
    "statut": "ailier_centre"
   },
   "8484958": {
@@ -5202,9 +5222,9 @@
    "equipe": "SJS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 56,
-   "gagnees": 25,
-   "moyenne": 11.2,
+   "misesAuJeu": 61,
+   "gagnees": 26,
+   "moyenne": 12.2,
    "statut": "officiel"
   },
   "8485406": {
