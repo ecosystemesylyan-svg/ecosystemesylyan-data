@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-10",
+ "dernierMatch": "2026-12-11",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -82,9 +82,9 @@
    "equipe": "CAR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 98,
-   "gagnees": 63,
-   "moyenne": 19.6,
+   "misesAuJeu": 109,
+   "gagnees": 67,
+   "moyenne": 21.8,
    "statut": "officiel"
   },
   "8473986": {
@@ -132,9 +132,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 83,
-   "gagnees": 43,
-   "moyenne": 16.6,
+   "misesAuJeu": 80,
+   "gagnees": 36,
+   "moyenne": 16.0,
    "statut": "officiel"
   },
   "8474189": {
@@ -202,9 +202,9 @@
    "equipe": "NYI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 24,
-   "gagnees": 15,
-   "moyenne": 4.8,
+   "misesAuJeu": 38,
+   "gagnees": 22,
+   "moyenne": 7.6,
    "statut": "officiel"
   },
   "8475172": {
@@ -242,9 +242,9 @@
    "equipe": "NYI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 46,
-   "gagnees": 21,
-   "moyenne": 9.2,
+   "misesAuJeu": 36,
+   "gagnees": 16,
+   "moyenne": 7.2,
    "statut": "officiel"
   },
   "8475235": {
@@ -371,10 +371,10 @@
    "nom": "Vladimir Tarasenko",
    "equipe": "NYR",
    "pos": "R",
-   "matchs": 2,
+   "matchs": 3,
    "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.5,
+   "moyenne": 0.33,
    "statut": "officiel"
   },
   "8475768": {
@@ -552,9 +552,9 @@
    "equipe": "NYI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 75,
-   "gagnees": 39,
-   "moyenne": 15.0,
+   "misesAuJeu": 77,
+   "gagnees": 44,
+   "moyenne": 15.4,
    "statut": "officiel"
   },
   "8476432": {
@@ -613,7 +613,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 11,
-   "gagnees": 5,
+   "gagnees": 4,
    "moyenne": 2.2,
    "statut": "officiel"
   },
@@ -622,9 +622,9 @@
    "equipe": "NYR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 86,
-   "gagnees": 45,
-   "moyenne": 17.2,
+   "misesAuJeu": 88,
+   "gagnees": 47,
+   "moyenne": 17.6,
    "statut": "officiel"
   },
   "8476460": {
@@ -643,7 +643,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 51,
-   "gagnees": 32,
+   "gagnees": 34,
    "moyenne": 10.2,
    "statut": "officiel"
   },
@@ -652,9 +652,9 @@
    "equipe": "NYR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 112,
-   "gagnees": 61,
-   "moyenne": 22.4,
+   "misesAuJeu": 111,
+   "gagnees": 63,
+   "moyenne": 22.2,
    "statut": "officiel"
   },
   "8476469": {
@@ -762,9 +762,9 @@
    "equipe": "CAR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 44,
-   "gagnees": 20,
-   "moyenne": 8.8,
+   "misesAuJeu": 43,
+   "gagnees": 17,
+   "moyenne": 8.6,
    "statut": "ailier_centre"
   },
   "8476878": {
@@ -843,7 +843,7 @@
    "pos": "L",
    "matchs": 5,
    "misesAuJeu": 2,
-   "gagnees": 1,
+   "gagnees": 0,
    "moyenne": 0.4,
    "statut": "officiel"
   },
@@ -931,7 +931,7 @@
    "nom": "Anton Blidh",
    "equipe": "NYR",
    "pos": "L",
-   "matchs": 1,
+   "matchs": 2,
    "misesAuJeu": 0,
    "gagnees": 0,
    "moyenne": 0.0,
@@ -1012,9 +1012,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 82,
-   "gagnees": 45,
-   "moyenne": 16.4,
+   "misesAuJeu": 87,
+   "gagnees": 48,
+   "moyenne": 17.4,
    "statut": "officiel"
   },
   "8477444": {
@@ -1062,9 +1062,9 @@
    "equipe": "DET",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 45,
-   "gagnees": 22,
-   "moyenne": 9.0,
+   "misesAuJeu": 44,
+   "gagnees": 19,
+   "moyenne": 8.8,
    "statut": "ailier_centre"
   },
   "8477476": {
@@ -1082,9 +1082,9 @@
    "equipe": "CAR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 4,
-   "gagnees": 1,
-   "moyenne": 0.8,
+   "misesAuJeu": 3,
+   "gagnees": 0,
+   "moyenne": 0.6,
    "statut": "officiel"
   },
   "8477479": {
@@ -1142,9 +1142,9 @@
    "equipe": "NYI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 97,
-   "gagnees": 57,
-   "moyenne": 19.4,
+   "misesAuJeu": 101,
+   "gagnees": 58,
+   "moyenne": 20.2,
    "statut": "officiel"
   },
   "8477501": {
@@ -1382,9 +1382,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 61,
-   "gagnees": 34,
-   "moyenne": 12.2,
+   "misesAuJeu": 62,
+   "gagnees": 36,
+   "moyenne": 12.4,
    "statut": "officiel"
   },
   "8477998": {
@@ -1491,10 +1491,10 @@
    "nom": "Pierre Engvall",
    "equipe": "NYI",
    "pos": "L",
-   "matchs": 1,
-   "misesAuJeu": 0,
-   "gagnees": 0,
-   "moyenne": 0.0,
+   "matchs": 2,
+   "misesAuJeu": 1,
+   "gagnees": 1,
+   "moyenne": 0.5,
    "statut": "officiel"
   },
   "8478133": {
@@ -1642,9 +1642,9 @@
    "equipe": "CAR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 80,
-   "gagnees": 34,
-   "moyenne": 16.0,
+   "misesAuJeu": 79,
+   "gagnees": 33,
+   "moyenne": 15.8,
    "statut": "officiel"
   },
   "8478434": {
@@ -1672,9 +1672,9 @@
    "equipe": "PHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 11,
-   "gagnees": 5,
-   "moyenne": 2.2,
+   "misesAuJeu": 12,
+   "gagnees": 6,
+   "moyenne": 2.4,
    "statut": "officiel"
   },
   "8478440": {
@@ -1702,9 +1702,9 @@
    "equipe": "NYI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 38,
-   "gagnees": 18,
-   "moyenne": 7.6,
+   "misesAuJeu": 32,
+   "gagnees": 15,
+   "moyenne": 6.4,
    "statut": "officiel"
   },
   "8478446": {
@@ -1853,7 +1853,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 38,
-   "gagnees": 20,
+   "gagnees": 22,
    "moyenne": 7.6,
    "statut": "officiel"
   },
@@ -1982,9 +1982,9 @@
    "equipe": "DET",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 4,
-   "gagnees": 2,
-   "moyenne": 0.8,
+   "misesAuJeu": 3,
+   "gagnees": 1,
+   "moyenne": 0.6,
    "statut": "officiel"
   },
   "8479343": {
@@ -2082,9 +2082,9 @@
    "equipe": "NYR",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 2,
+   "misesAuJeu": 0,
    "gagnees": 0,
-   "moyenne": 0.4,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8479400": {
@@ -2115,6 +2115,16 @@
    "misesAuJeu": 29,
    "gagnees": 16,
    "moyenne": 5.8,
+   "statut": "officiel"
+  },
+  "8479423": {
+   "nom": "Alex Nylander",
+   "equipe": "CGY",
+   "pos": "L",
+   "matchs": 1,
+   "misesAuJeu": 0,
+   "gagnees": 0,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8479520": {
@@ -2422,9 +2432,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 65,
-   "gagnees": 38,
-   "moyenne": 13.0,
+   "misesAuJeu": 58,
+   "gagnees": 30,
+   "moyenne": 11.6,
    "statut": "officiel"
   },
   "8480029": {
@@ -2532,9 +2542,9 @@
    "equipe": "PHI",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 52,
-   "gagnees": 17,
-   "moyenne": 10.4,
+   "misesAuJeu": 50,
+   "gagnees": 22,
+   "moyenne": 10.0,
    "statut": "ailier_centre"
   },
   "8480259": {
@@ -2642,9 +2652,9 @@
    "equipe": "CGY",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 1,
-   "gagnees": 1,
-   "moyenne": 0.2,
+   "misesAuJeu": 7,
+   "gagnees": 4,
+   "moyenne": 1.4,
    "statut": "officiel"
   },
   "8480801": {
@@ -2659,12 +2669,12 @@
   },
   "8480802": {
    "nom": "Ryan McLeod",
-   "equipe": "BUF",
+   "equipe": "NYR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 59,
-   "gagnees": 41,
-   "moyenne": 11.8,
+   "misesAuJeu": 55,
+   "gagnees": 34,
+   "moyenne": 11.0,
    "statut": "officiel"
   },
   "8480806": {
@@ -2692,9 +2702,9 @@
    "equipe": "CAR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 29,
+   "misesAuJeu": 30,
    "gagnees": 13,
-   "moyenne": 5.8,
+   "moyenne": 6.0,
    "statut": "officiel"
   },
   "8480830": {
@@ -2842,9 +2852,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 66,
-   "gagnees": 29,
-   "moyenne": 13.2,
+   "misesAuJeu": 67,
+   "gagnees": 27,
+   "moyenne": 13.4,
    "statut": "officiel"
   },
   "8481032": {
@@ -2873,7 +2883,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 1,
-   "gagnees": 1,
+   "gagnees": 0,
    "moyenne": 0.2,
    "statut": "centre_aile"
   },
@@ -2972,9 +2982,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 33,
-   "gagnees": 16,
-   "moyenne": 6.6,
+   "misesAuJeu": 28,
+   "gagnees": 11,
+   "moyenne": 5.6,
    "statut": "officiel"
   },
   "8481528": {
@@ -3002,9 +3012,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 7,
-   "gagnees": 2,
-   "moyenne": 1.4,
+   "misesAuJeu": 4,
+   "gagnees": 1,
+   "moyenne": 0.8,
    "statut": "centre_aile"
   },
   "8481534": {
@@ -3152,9 +3162,9 @@
    "equipe": "NYI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8481604": {
@@ -3312,9 +3322,9 @@
    "equipe": "NYR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 3,
-   "gagnees": 2,
-   "moyenne": 0.6,
+   "misesAuJeu": 6,
+   "gagnees": 3,
+   "moyenne": 1.2,
    "statut": "officiel"
   },
   "8481827": {
@@ -3442,9 +3452,9 @@
    "equipe": "CAR",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 4,
+   "misesAuJeu": 3,
    "gagnees": 0,
-   "moyenne": 0.8,
+   "moyenne": 0.6,
    "statut": "officiel"
   },
   "8482097": {
@@ -3462,9 +3472,9 @@
    "equipe": "NYR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8482110": {
@@ -3602,9 +3612,9 @@
    "equipe": "NYR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 12,
-   "gagnees": 5,
-   "moyenne": 2.4,
+   "misesAuJeu": 10,
+   "gagnees": 4,
+   "moyenne": 2.0,
    "statut": "officiel"
   },
   "8482159": {
@@ -3612,9 +3622,9 @@
    "equipe": "PHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
-   "gagnees": 0,
-   "moyenne": 0.2,
+   "misesAuJeu": 2,
+   "gagnees": 1,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8482160": {
@@ -3671,10 +3681,10 @@
    "nom": "Rory Kerins",
    "equipe": "CGY",
    "pos": "C",
-   "matchs": 3,
-   "misesAuJeu": 4,
+   "matchs": 4,
+   "misesAuJeu": 5,
    "gagnees": 3,
-   "moyenne": 1.33,
+   "moyenne": 1.25,
    "statut": "centre_aile"
   },
   "8482213": {
@@ -3852,9 +3862,9 @@
    "equipe": "CGY",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 17,
+   "misesAuJeu": 19,
    "gagnees": 7,
-   "moyenne": 3.4,
+   "moyenne": 3.8,
    "statut": "officiel"
   },
   "8482691": {
@@ -3882,9 +3892,9 @@
    "equipe": "CAR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 57,
-   "gagnees": 24,
-   "moyenne": 11.4,
+   "misesAuJeu": 58,
+   "gagnees": 25,
+   "moyenne": 11.6,
    "statut": "officiel"
   },
   "8482703": {
@@ -4302,9 +4312,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 19,
+   "misesAuJeu": 20,
    "gagnees": 9,
-   "moyenne": 3.8,
+   "moyenne": 4.0,
    "statut": "officiel"
   },
   "8483468": {
@@ -4572,9 +4582,9 @@
    "equipe": "NYR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 59,
-   "gagnees": 31,
-   "moyenne": 11.8,
+   "misesAuJeu": 64,
+   "gagnees": 34,
+   "moyenne": 12.8,
    "statut": "officiel"
   },
   "8483695": {
@@ -4632,9 +4642,9 @@
    "equipe": "PHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 6,
-   "gagnees": 1,
-   "moyenne": 1.2,
+   "misesAuJeu": 1,
+   "gagnees": 0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8483808": {
@@ -4682,9 +4692,9 @@
    "equipe": "NYR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 32,
-   "gagnees": 19,
-   "moyenne": 6.4,
+   "misesAuJeu": 22,
+   "gagnees": 15,
+   "moyenne": 4.4,
    "statut": "officiel"
   },
   "8484142": {
@@ -4692,9 +4702,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 39,
-   "gagnees": 14,
-   "moyenne": 7.8,
+   "misesAuJeu": 41,
+   "gagnees": 18,
+   "moyenne": 8.2,
    "statut": "officiel"
   },
   "8484144": {
@@ -4742,9 +4752,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 47,
-   "gagnees": 28,
-   "moyenne": 9.4,
+   "misesAuJeu": 44,
+   "gagnees": 21,
+   "moyenne": 8.8,
    "statut": "officiel"
   },
   "8484158": {
@@ -4762,9 +4772,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 24,
-   "gagnees": 10,
-   "moyenne": 4.8,
+   "misesAuJeu": 30,
+   "gagnees": 14,
+   "moyenne": 6.0,
    "statut": "officiel"
   },
   "8484164": {
@@ -5022,9 +5032,9 @@
    "equipe": "DET",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 36,
-   "gagnees": 20,
-   "moyenne": 7.2,
+   "misesAuJeu": 55,
+   "gagnees": 29,
+   "moyenne": 11.0,
    "statut": "officiel"
   },
   "8484509": {
@@ -5152,9 +5162,9 @@
    "equipe": "CGY",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
-   "gagnees": 1,
-   "moyenne": 0.2,
+   "misesAuJeu": 0,
+   "gagnees": 0,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8484901": {
