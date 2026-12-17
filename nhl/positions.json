@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-15",
+ "dernierMatch": "2026-12-16",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -632,9 +632,9 @@
    "equipe": "NYR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 81,
-   "gagnees": 50,
-   "moyenne": 16.2,
+   "misesAuJeu": 85,
+   "gagnees": 47,
+   "moyenne": 17.0,
    "statut": "officiel"
   },
   "8476460": {
@@ -652,9 +652,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 54,
-   "gagnees": 39,
-   "moyenne": 10.8,
+   "misesAuJeu": 67,
+   "gagnees": 44,
+   "moyenne": 13.4,
    "statut": "officiel"
   },
   "8476468": {
@@ -662,9 +662,9 @@
    "equipe": "NYR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 112,
-   "gagnees": 64,
-   "moyenne": 22.4,
+   "misesAuJeu": 111,
+   "gagnees": 67,
+   "moyenne": 22.2,
    "statut": "officiel"
   },
   "8476469": {
@@ -941,7 +941,7 @@
    "nom": "Anton Blidh",
    "equipe": "NYR",
    "pos": "L",
-   "matchs": 2,
+   "matchs": 3,
    "misesAuJeu": 0,
    "gagnees": 0,
    "moyenne": 0.0,
@@ -1392,9 +1392,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 63,
-   "gagnees": 35,
-   "moyenne": 12.6,
+   "misesAuJeu": 62,
+   "gagnees": 30,
+   "moyenne": 12.4,
    "statut": "officiel"
   },
   "8477998": {
@@ -1682,9 +1682,9 @@
    "equipe": "PHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 8,
+   "misesAuJeu": 7,
    "gagnees": 4,
-   "moyenne": 1.6,
+   "moyenne": 1.4,
    "statut": "officiel"
   },
   "8478440": {
@@ -2392,9 +2392,9 @@
    "equipe": "PHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 0,
-   "gagnees": 0,
-   "moyenne": 0.0,
+   "misesAuJeu": 1,
+   "gagnees": 1,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8480018": {
@@ -2552,9 +2552,9 @@
    "equipe": "PHI",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 53,
-   "gagnees": 23,
-   "moyenne": 10.6,
+   "misesAuJeu": 58,
+   "gagnees": 29,
+   "moyenne": 11.6,
    "statut": "ailier_centre"
   },
   "8480259": {
@@ -2683,7 +2683,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 51,
-   "gagnees": 25,
+   "gagnees": 23,
    "moyenne": 10.2,
    "statut": "officiel"
   },
@@ -3023,7 +3023,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 3,
-   "gagnees": 1,
+   "gagnees": 2,
    "moyenne": 0.6,
    "statut": "centre_aile"
   },
@@ -3332,9 +3332,9 @@
    "equipe": "NYR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 6,
-   "gagnees": 2,
-   "moyenne": 1.2,
+   "misesAuJeu": 5,
+   "gagnees": 1,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8481827": {
@@ -3622,9 +3622,9 @@
    "equipe": "NYR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 8,
-   "gagnees": 4,
-   "moyenne": 1.6,
+   "misesAuJeu": 6,
+   "gagnees": 3,
+   "moyenne": 1.2,
    "statut": "officiel"
   },
   "8482159": {
@@ -4592,9 +4592,9 @@
    "equipe": "NYR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 60,
-   "gagnees": 33,
-   "moyenne": 12.0,
+   "misesAuJeu": 54,
+   "gagnees": 32,
+   "moyenne": 10.8,
    "statut": "officiel"
   },
   "8483695": {
@@ -4702,19 +4702,19 @@
    "equipe": "NYR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 18,
-   "gagnees": 13,
-   "moyenne": 3.6,
-   "statut": "officiel"
+   "misesAuJeu": 9,
+   "gagnees": 7,
+   "moyenne": 1.8,
+   "statut": "centre_aile"
   },
   "8484142": {
    "nom": "Denver Barkey",
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 42,
-   "gagnees": 20,
-   "moyenne": 8.4,
+   "misesAuJeu": 37,
+   "gagnees": 16,
+   "moyenne": 7.4,
    "statut": "officiel"
   },
   "8484144": {
@@ -5322,9 +5322,9 @@
    "equipe": "PHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 0,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8485414": {
