@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-17",
+ "dernierMatch": "2026-12-18",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -73,7 +73,7 @@
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 45,
-   "gagnees": 30,
+   "gagnees": 29,
    "moyenne": 9.0,
    "statut": "ailier_centre"
   },
@@ -532,9 +532,9 @@
    "equipe": "OTT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.2,
    "statut": "centre_aile"
   },
   "8476399": {
@@ -742,9 +742,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 83,
+   "misesAuJeu": 79,
    "gagnees": 42,
-   "moyenne": 16.6,
+   "moyenne": 15.8,
    "statut": "officiel"
   },
   "8476826": {
@@ -1102,9 +1102,9 @@
    "equipe": "CHI",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 0,
-   "gagnees": 0,
-   "moyenne": 0.0,
+   "misesAuJeu": 1,
+   "gagnees": 1,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8477492": {
@@ -1382,9 +1382,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 19,
-   "gagnees": 10,
-   "moyenne": 3.8,
+   "misesAuJeu": 18,
+   "gagnees": 8,
+   "moyenne": 3.6,
    "statut": "officiel"
   },
   "8477989": {
@@ -1543,7 +1543,7 @@
    "pos": "L",
    "matchs": 5,
    "misesAuJeu": 1,
-   "gagnees": 0,
+   "gagnees": 1,
    "moyenne": 0.2,
    "statut": "officiel"
   },
@@ -2532,9 +2532,9 @@
    "equipe": "OTT",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8480208": {
@@ -2542,9 +2542,9 @@
    "equipe": "OTT",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 2,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8480220": {
@@ -3002,9 +3002,9 @@
    "equipe": "OTT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 36,
-   "gagnees": 22,
-   "moyenne": 7.2,
+   "misesAuJeu": 38,
+   "gagnees": 20,
+   "moyenne": 7.6,
    "statut": "officiel"
   },
   "8481532": {
@@ -3162,9 +3162,9 @@
    "equipe": "OTT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 65,
-   "gagnees": 24,
-   "moyenne": 13.0,
+   "misesAuJeu": 63,
+   "gagnees": 25,
+   "moyenne": 12.6,
    "statut": "officiel"
   },
   "8481601": {
@@ -3372,9 +3372,9 @@
    "equipe": "CHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 2,
    "gagnees": 1,
-   "moyenne": 0.6,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8482070": {
@@ -3452,9 +3452,9 @@
    "equipe": "OTT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 41,
-   "gagnees": 26,
-   "moyenne": 8.2,
+   "misesAuJeu": 38,
+   "gagnees": 20,
+   "moyenne": 7.6,
    "statut": "officiel"
   },
   "8482093": {
@@ -3512,9 +3512,9 @@
    "equipe": "OTT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 54,
-   "gagnees": 35,
-   "moyenne": 10.8,
+   "misesAuJeu": 58,
+   "gagnees": 38,
+   "moyenne": 11.6,
    "statut": "officiel"
   },
   "8482118": {
@@ -4292,9 +4292,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 44,
-   "gagnees": 15,
-   "moyenne": 8.8,
+   "misesAuJeu": 52,
+   "gagnees": 18,
+   "moyenne": 10.4,
    "statut": "officiel"
   },
   "8483455": {
@@ -4412,9 +4412,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 46,
-   "gagnees": 19,
-   "moyenne": 9.2,
+   "misesAuJeu": 50,
+   "gagnees": 23,
+   "moyenne": 10.0,
    "statut": "officiel"
   },
   "8483497": {
@@ -4592,9 +4592,9 @@
    "equipe": "OTT",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 25,
-   "gagnees": 15,
-   "moyenne": 5.0,
+   "misesAuJeu": 29,
+   "gagnees": 17,
+   "moyenne": 5.8,
    "statut": "officiel"
   },
   "8483690": {
@@ -5012,9 +5012,9 @@
    "equipe": "CHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 76,
-   "gagnees": 32,
-   "moyenne": 15.2,
+   "misesAuJeu": 79,
+   "gagnees": 39,
+   "moyenne": 15.8,
    "statut": "ailier_centre"
   },
   "8484392": {
@@ -5292,9 +5292,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 9,
-   "gagnees": 1,
-   "moyenne": 1.8,
+   "misesAuJeu": 4,
+   "gagnees": 0,
+   "moyenne": 0.8,
    "statut": "centre_aile"
   },
   "8485395": {
