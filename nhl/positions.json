@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-18",
+ "dernierMatch": "2026-12-19",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -682,9 +682,9 @@
    "equipe": "NJD",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 11,
-   "gagnees": 3,
-   "moyenne": 2.2,
+   "misesAuJeu": 9,
+   "gagnees": 2,
+   "moyenne": 1.8,
    "statut": "officiel"
   },
   "8476479": {
@@ -902,9 +902,9 @@
    "equipe": "NJD",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 0,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8477021": {
@@ -1183,7 +1183,7 @@
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 5,
-   "gagnees": 1,
+   "gagnees": 0,
    "moyenne": 1.0,
    "statut": "officiel"
   },
@@ -1572,9 +1572,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 78,
-   "gagnees": 46,
-   "moyenne": 15.6,
+   "misesAuJeu": 77,
+   "gagnees": 44,
+   "moyenne": 15.4,
    "statut": "officiel"
   },
   "8478402": {
@@ -1842,9 +1842,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 52,
-   "gagnees": 28,
-   "moyenne": 10.4,
+   "misesAuJeu": 58,
+   "gagnees": 30,
+   "moyenne": 11.6,
    "statut": "officiel"
   },
   "8478550": {
@@ -2212,9 +2212,9 @@
    "equipe": "BOS",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 4,
+   "misesAuJeu": 3,
    "gagnees": 2,
-   "moyenne": 0.8,
+   "moyenne": 0.6,
    "statut": "officiel"
   },
   "8479671": {
@@ -2293,7 +2293,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 30,
-   "gagnees": 13,
+   "gagnees": 15,
    "moyenne": 6.0,
    "statut": "officiel"
   },
@@ -2322,9 +2322,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 3,
-   "gagnees": 0,
-   "moyenne": 0.6,
+   "misesAuJeu": 9,
+   "gagnees": 2,
+   "moyenne": 1.8,
    "statut": "centre_aile"
   },
   "8480002": {
@@ -2332,9 +2332,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 111,
-   "gagnees": 61,
-   "moyenne": 22.2,
+   "misesAuJeu": 112,
+   "gagnees": 60,
+   "moyenne": 22.4,
    "statut": "officiel"
   },
   "8480003": {
@@ -2342,10 +2342,10 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 15,
-   "gagnees": 6,
-   "moyenne": 3.0,
-   "statut": "officiel"
+   "misesAuJeu": 6,
+   "gagnees": 2,
+   "moyenne": 1.2,
+   "statut": "centre_aile"
   },
   "8480007": {
    "nom": "Jonas Rondbjerg",
@@ -2612,9 +2612,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 36,
-   "gagnees": 16,
-   "moyenne": 7.2,
+   "misesAuJeu": 38,
+   "gagnees": 20,
+   "moyenne": 7.6,
    "statut": "officiel"
   },
   "8480448": {
@@ -3112,9 +3112,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 55,
-   "gagnees": 18,
-   "moyenne": 11.0,
+   "misesAuJeu": 61,
+   "gagnees": 19,
+   "moyenne": 12.2,
    "statut": "officiel"
   },
   "8481577": {
@@ -3282,9 +3282,9 @@
    "equipe": "NJD",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 6,
+   "misesAuJeu": 5,
    "gagnees": 1,
-   "moyenne": 1.2,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8481725": {
@@ -3672,9 +3672,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 6,
+   "misesAuJeu": 7,
    "gagnees": 2,
-   "moyenne": 1.2,
+   "moyenne": 1.4,
    "statut": "centre_aile"
   },
   "8482201": {
@@ -4402,9 +4402,9 @@
    "equipe": "BOS",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 62,
-   "gagnees": 34,
-   "moyenne": 12.4,
+   "misesAuJeu": 60,
+   "gagnees": 31,
+   "moyenne": 12.0,
    "statut": "officiel"
   },
   "8483491": {
@@ -4622,9 +4622,9 @@
    "equipe": "NJD",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 23,
-   "gagnees": 11,
-   "moyenne": 4.6,
+   "misesAuJeu": 31,
+   "gagnees": 14,
+   "moyenne": 6.2,
    "statut": "officiel"
   },
   "8483731": {
@@ -4711,10 +4711,10 @@
    "nom": "Ivan Ivan",
    "equipe": "BOS",
    "pos": "C",
-   "matchs": 3,
-   "misesAuJeu": 22,
-   "gagnees": 11,
-   "moyenne": 7.33,
+   "matchs": 4,
+   "misesAuJeu": 26,
+   "gagnees": 14,
+   "moyenne": 6.5,
    "statut": "officiel"
   },
   "8484136": {
