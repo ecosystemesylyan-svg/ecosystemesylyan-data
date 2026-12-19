@@ -132,9 +132,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 77,
-   "gagnees": 36,
-   "moyenne": 15.4,
+   "misesAuJeu": 69,
+   "gagnees": 31,
+   "moyenne": 13.8,
    "statut": "officiel"
   },
   "8474189": {
@@ -142,9 +142,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 38,
-   "gagnees": 22,
-   "moyenne": 7.6,
+   "misesAuJeu": 40,
+   "gagnees": 24,
+   "moyenne": 8.0,
    "statut": "officiel"
   },
   "8474564": {
@@ -512,9 +512,9 @@
    "equipe": "UTA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 71,
-   "gagnees": 40,
-   "moyenne": 14.2,
+   "misesAuJeu": 67,
+   "gagnees": 39,
+   "moyenne": 13.4,
    "statut": "officiel"
   },
   "8476392": {
@@ -592,9 +592,9 @@
    "equipe": "EDM",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 66,
-   "gagnees": 26,
-   "moyenne": 13.2,
+   "misesAuJeu": 61,
+   "gagnees": 24,
+   "moyenne": 12.2,
    "statut": "officiel"
   },
   "8476455": {
@@ -611,7 +611,7 @@
    "nom": "Jonathan Huberdeau",
    "equipe": "CGY",
    "pos": "L",
-   "matchs": 2,
+   "matchs": 3,
    "misesAuJeu": 0,
    "gagnees": 0,
    "moyenne": 0.0,
@@ -622,10 +622,10 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 11,
-   "gagnees": 5,
-   "moyenne": 2.2,
-   "statut": "officiel"
+   "misesAuJeu": 7,
+   "gagnees": 3,
+   "moyenne": 1.4,
+   "statut": "centre_aile"
   },
   "8476459": {
    "nom": "Mika Zibanejad",
@@ -992,9 +992,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 4,
+   "misesAuJeu": 5,
    "gagnees": 0,
-   "moyenne": 0.8,
+   "moyenne": 1.0,
    "statut": "centre_aile"
   },
   "8477416": {
@@ -1052,9 +1052,9 @@
    "equipe": "EDM",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 47,
-   "gagnees": 20,
-   "moyenne": 9.4,
+   "misesAuJeu": 51,
+   "gagnees": 22,
+   "moyenne": 10.2,
    "statut": "officiel"
   },
   "8477451": {
@@ -1123,7 +1123,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 79,
-   "gagnees": 46,
+   "gagnees": 45,
    "moyenne": 15.8,
    "statut": "officiel"
   },
@@ -1242,9 +1242,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 29,
-   "gagnees": 13,
-   "moyenne": 5.8,
+   "misesAuJeu": 25,
+   "gagnees": 12,
+   "moyenne": 5.0,
    "statut": "officiel"
   },
   "8477934": {
@@ -1262,9 +1262,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 78,
-   "gagnees": 38,
-   "moyenne": 15.6,
+   "misesAuJeu": 74,
+   "gagnees": 36,
+   "moyenne": 14.8,
    "statut": "officiel"
   },
   "8477939": {
@@ -1323,7 +1323,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 24,
-   "gagnees": 11,
+   "gagnees": 7,
    "moyenne": 4.8,
    "statut": "officiel"
   },
@@ -1582,9 +1582,9 @@
    "equipe": "EDM",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 46,
-   "gagnees": 23,
-   "moyenne": 9.2,
+   "misesAuJeu": 45,
+   "gagnees": 21,
+   "moyenne": 9.0,
    "statut": "officiel"
   },
   "8478403": {
@@ -1872,9 +1872,9 @@
    "equipe": "UTA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 61,
-   "gagnees": 35,
-   "moyenne": 12.2,
+   "misesAuJeu": 57,
+   "gagnees": 32,
+   "moyenne": 11.4,
    "statut": "officiel"
   },
   "8478856": {
@@ -2199,7 +2199,7 @@
   },
   "8479638": {
    "nom": "Justin Brazeau",
-   "equipe": "PIT",
+   "equipe": "EDM",
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 0,
@@ -2443,7 +2443,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 64,
-   "gagnees": 34,
+   "gagnees": 36,
    "moyenne": 12.8,
    "statut": "officiel"
   },
@@ -2522,9 +2522,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 8,
+   "misesAuJeu": 6,
    "gagnees": 3,
-   "moyenne": 1.6,
+   "moyenne": 1.2,
    "statut": "centre_aile"
   },
   "8480188": {
@@ -2662,9 +2662,9 @@
    "equipe": "CGY",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 7,
+   "misesAuJeu": 8,
    "gagnees": 4,
-   "moyenne": 1.4,
+   "moyenne": 1.6,
    "statut": "officiel"
   },
   "8480801": {
@@ -2772,9 +2772,9 @@
    "equipe": "UTA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 51,
+   "misesAuJeu": 54,
    "gagnees": 27,
-   "moyenne": 10.2,
+   "moyenne": 10.8,
    "statut": "officiel"
   },
   "8480855": {
@@ -2782,9 +2782,9 @@
    "equipe": "UTA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 4,
    "gagnees": 2,
-   "moyenne": 0.6,
+   "moyenne": 0.8,
    "statut": "centre_aile"
   },
   "8480870": {
@@ -2862,9 +2862,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 62,
-   "gagnees": 26,
-   "moyenne": 12.4,
+   "misesAuJeu": 67,
+   "gagnees": 29,
+   "moyenne": 13.4,
    "statut": "officiel"
   },
   "8481032": {
@@ -3502,9 +3502,9 @@
    "equipe": "FLA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 65,
+   "misesAuJeu": 67,
    "gagnees": 29,
-   "moyenne": 13.0,
+   "moyenne": 13.4,
    "statut": "officiel"
   },
   "8482116": {
@@ -3872,9 +3872,9 @@
    "equipe": "CGY",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 27,
-   "gagnees": 9,
-   "moyenne": 5.4,
+   "misesAuJeu": 25,
+   "gagnees": 8,
+   "moyenne": 5.0,
    "statut": "ailier_centre"
   },
   "8482691": {
@@ -3912,9 +3912,9 @@
    "equipe": "EDM",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 5,
+   "misesAuJeu": 7,
    "gagnees": 1,
-   "moyenne": 1.0,
+   "moyenne": 1.4,
    "statut": "centre_aile"
   },
   "8482705": {
@@ -4471,10 +4471,10 @@
    "nom": "Matt Savoie",
    "equipe": "EDM",
    "pos": "C",
-   "matchs": 1,
-   "misesAuJeu": 1,
-   "gagnees": 0,
-   "moyenne": 1.0,
+   "matchs": 2,
+   "misesAuJeu": 3,
+   "gagnees": 1,
+   "moyenne": 1.5,
    "statut": "officiel"
   },
   "8483513": {
@@ -4582,9 +4582,9 @@
    "equipe": "CGY",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 4,
+   "misesAuJeu": 5,
    "gagnees": 3,
-   "moyenne": 0.8,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8483675": {
@@ -4662,9 +4662,9 @@
    "equipe": "FLA",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 6,
+   "misesAuJeu": 5,
    "gagnees": 2,
-   "moyenne": 1.2,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8483787": {
@@ -4782,9 +4782,9 @@
    "equipe": "CGY",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 39,
-   "gagnees": 21,
-   "moyenne": 7.8,
+   "misesAuJeu": 41,
+   "gagnees": 23,
+   "moyenne": 8.2,
    "statut": "officiel"
   },
   "8484158": {
@@ -5202,9 +5202,9 @@
    "equipe": "CGY",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 2,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8484901": {
@@ -5483,7 +5483,7 @@
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 16,
-   "gagnees": 8,
+   "gagnees": 9,
    "moyenne": 3.2,
    "statut": "officiel"
   },
