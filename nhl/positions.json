@@ -513,7 +513,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 75,
-   "gagnees": 49,
+   "gagnees": 50,
    "moyenne": 15.0,
    "statut": "officiel"
   },
@@ -3423,7 +3423,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 72,
-   "gagnees": 41,
+   "gagnees": 40,
    "moyenne": 14.4,
    "statut": "officiel"
   },
