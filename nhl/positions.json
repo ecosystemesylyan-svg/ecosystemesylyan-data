@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-26",
+ "dernierMatch": "2026-12-27",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -652,9 +652,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 49,
-   "gagnees": 26,
-   "moyenne": 9.8,
+   "misesAuJeu": 43,
+   "gagnees": 20,
+   "moyenne": 8.6,
    "statut": "officiel"
   },
   "8476468": {
@@ -742,9 +742,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 81,
-   "gagnees": 47,
-   "moyenne": 16.2,
+   "misesAuJeu": 82,
+   "gagnees": 51,
+   "moyenne": 16.4,
    "statut": "officiel"
   },
   "8476826": {
@@ -1382,9 +1382,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 14,
-   "gagnees": 5,
-   "moyenne": 2.8,
+   "misesAuJeu": 13,
+   "gagnees": 4,
+   "moyenne": 2.6,
    "statut": "officiel"
   },
   "8477989": {
@@ -1392,9 +1392,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 75,
-   "gagnees": 42,
-   "moyenne": 15.0,
+   "misesAuJeu": 76,
+   "gagnees": 44,
+   "moyenne": 15.2,
    "statut": "officiel"
   },
   "8477998": {
@@ -1862,9 +1862,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 40,
-   "gagnees": 25,
-   "moyenne": 8.0,
+   "misesAuJeu": 47,
+   "gagnees": 31,
+   "moyenne": 9.4,
    "statut": "officiel"
   },
   "8478831": {
@@ -2562,9 +2562,9 @@
    "equipe": "PHI",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 59,
-   "gagnees": 33,
-   "moyenne": 11.8,
+   "misesAuJeu": 55,
+   "gagnees": 32,
+   "moyenne": 11.0,
    "statut": "ailier_centre"
   },
   "8480259": {
@@ -3032,9 +3032,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 4,
-   "gagnees": 2,
-   "moyenne": 0.8,
+   "misesAuJeu": 8,
+   "gagnees": 3,
+   "moyenne": 1.6,
    "statut": "centre_aile"
   },
   "8481534": {
@@ -4312,9 +4312,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 55,
-   "gagnees": 20,
-   "moyenne": 11.0,
+   "misesAuJeu": 47,
+   "gagnees": 21,
+   "moyenne": 9.4,
    "statut": "officiel"
   },
   "8483455": {
@@ -4432,9 +4432,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 46,
-   "gagnees": 22,
-   "moyenne": 9.2,
+   "misesAuJeu": 45,
+   "gagnees": 20,
+   "moyenne": 9.0,
    "statut": "officiel"
   },
   "8483497": {
@@ -4682,9 +4682,9 @@
    "equipe": "PHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8483808": {
@@ -4742,9 +4742,9 @@
    "equipe": "PHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 54,
-   "gagnees": 20,
-   "moyenne": 10.8,
+   "misesAuJeu": 59,
+   "gagnees": 23,
+   "moyenne": 11.8,
    "statut": "officiel"
   },
   "8484144": {
@@ -4892,9 +4892,9 @@
    "equipe": "CHI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 4,
+   "misesAuJeu": 3,
    "gagnees": 0,
-   "moyenne": 0.8,
+   "moyenne": 0.6,
    "statut": "centre_aile"
   },
   "8484201": {
@@ -5022,9 +5022,9 @@
    "equipe": "PHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 5,
    "gagnees": 0,
-   "moyenne": 0.6,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8484388": {
@@ -5042,9 +5042,9 @@
    "equipe": "CHI",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 77,
-   "gagnees": 37,
-   "moyenne": 15.4,
+   "misesAuJeu": 78,
+   "gagnees": 38,
+   "moyenne": 15.6,
    "statut": "ailier_centre"
   },
   "8484392": {
