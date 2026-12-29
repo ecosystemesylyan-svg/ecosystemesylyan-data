@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-27",
+ "dernierMatch": "2026-12-28",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -62,9 +62,9 @@
    "equipe": "MIN",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 6,
-   "gagnees": 5,
-   "moyenne": 1.2,
+   "misesAuJeu": 10,
+   "gagnees": 9,
+   "moyenne": 2.0,
    "statut": "officiel"
   },
   "8473512": {
@@ -292,9 +292,9 @@
    "equipe": "VGK",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 29,
-   "gagnees": 14,
-   "moyenne": 5.8,
+   "misesAuJeu": 26,
+   "gagnees": 12,
+   "moyenne": 5.2,
    "statut": "officiel"
   },
   "8475413": {
@@ -543,7 +543,7 @@
    "pos": "L",
    "matchs": 5,
    "misesAuJeu": 3,
-   "gagnees": 2,
+   "gagnees": 1,
    "moyenne": 0.6,
    "statut": "officiel"
   },
@@ -572,9 +572,9 @@
    "equipe": "VGK",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 68,
-   "gagnees": 31,
-   "moyenne": 13.6,
+   "misesAuJeu": 70,
+   "gagnees": 35,
+   "moyenne": 14.0,
    "statut": "officiel"
   },
   "8476453": {
@@ -802,9 +802,9 @@
    "equipe": "VGK",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 71,
-   "gagnees": 42,
-   "moyenne": 14.2,
+   "misesAuJeu": 74,
+   "gagnees": 43,
+   "moyenne": 14.8,
    "statut": "officiel"
   },
   "8476882": {
@@ -1043,7 +1043,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 48,
-   "gagnees": 29,
+   "gagnees": 26,
    "moyenne": 9.6,
    "statut": "officiel"
   },
@@ -1062,9 +1062,9 @@
    "equipe": "MIN",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 68,
+   "misesAuJeu": 65,
    "gagnees": 39,
-   "moyenne": 13.6,
+   "moyenne": 13.0,
    "statut": "ailier_centre"
   },
   "8477456": {
@@ -1592,9 +1592,9 @@
    "equipe": "VGK",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 83,
-   "gagnees": 39,
-   "moyenne": 16.6,
+   "misesAuJeu": 91,
+   "gagnees": 40,
+   "moyenne": 18.2,
    "statut": "officiel"
   },
   "8478413": {
@@ -1793,7 +1793,7 @@
    "pos": "R",
    "matchs": 5,
    "misesAuJeu": 4,
-   "gagnees": 2,
+   "gagnees": 1,
    "moyenne": 0.8,
    "statut": "officiel"
   },
@@ -1802,9 +1802,9 @@
    "equipe": "MIN",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 93,
-   "gagnees": 56,
-   "moyenne": 18.6,
+   "misesAuJeu": 98,
+   "gagnees": 58,
+   "moyenne": 19.6,
    "statut": "officiel"
   },
   "8478498": {
@@ -3042,9 +3042,9 @@
    "equipe": "VGK",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 3,
-   "gagnees": 3,
-   "moyenne": 0.6,
+   "misesAuJeu": 4,
+   "gagnees": 4,
+   "moyenne": 0.8,
    "statut": "centre_aile"
   },
   "8481535": {
@@ -3092,9 +3092,9 @@
    "equipe": "MIN",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 5,
+   "misesAuJeu": 3,
    "gagnees": 2,
-   "moyenne": 1.0,
+   "moyenne": 0.6,
    "statut": "officiel"
   },
   "8481554": {
@@ -3112,9 +3112,9 @@
    "equipe": "MIN",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 6,
-   "gagnees": 2,
-   "moyenne": 1.2,
+   "misesAuJeu": 8,
+   "gagnees": 3,
+   "moyenne": 1.6,
    "statut": "officiel"
   },
   "8481559": {
@@ -4542,9 +4542,9 @@
    "equipe": "MIN",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 27,
-   "gagnees": 14,
-   "moyenne": 5.4,
+   "misesAuJeu": 31,
+   "gagnees": 15,
+   "moyenne": 6.2,
    "statut": "ailier_centre"
   },
   "8483526": {
@@ -4562,9 +4562,9 @@
    "equipe": "VGK",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.2,
    "statut": "centre_aile"
   },
   "8483570": {
