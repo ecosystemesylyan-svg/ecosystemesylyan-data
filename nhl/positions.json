@@ -1,5 +1,5 @@
 {
- "dernierMatch": "2026-12-29",
+ "dernierMatch": "2026-12-30",
  "regle": {
   "matchs": 5,
   "minMatchs": 3,
@@ -202,9 +202,9 @@
    "equipe": "NYI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 72,
-   "gagnees": 36,
-   "moyenne": 14.4,
+   "misesAuJeu": 69,
+   "gagnees": 34,
+   "moyenne": 13.8,
    "statut": "officiel"
   },
   "8475172": {
@@ -242,9 +242,9 @@
    "equipe": "NYI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 51,
+   "misesAuJeu": 48,
    "gagnees": 25,
-   "moyenne": 10.2,
+   "moyenne": 9.6,
    "statut": "officiel"
   },
   "8475235": {
@@ -492,9 +492,9 @@
    "equipe": "NYI",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 5,
-   "gagnees": 0,
-   "moyenne": 1.0,
+   "misesAuJeu": 8,
+   "gagnees": 2,
+   "moyenne": 1.6,
    "statut": "officiel"
   },
   "8476374": {
@@ -553,7 +553,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 79,
-   "gagnees": 45,
+   "gagnees": 50,
    "moyenne": 15.8,
    "statut": "officiel"
   },
@@ -792,9 +792,9 @@
    "equipe": "WSH",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 0,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8476881": {
@@ -1312,10 +1312,10 @@
    "equipe": "WSH",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 24,
+   "misesAuJeu": 28,
    "gagnees": 6,
-   "moyenne": 4.8,
-   "statut": "officiel"
+   "moyenne": 5.6,
+   "statut": "ailier_centre"
   },
   "8477951": {
    "nom": "Nick Schmaltz",
@@ -1692,9 +1692,9 @@
    "equipe": "WSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 54,
-   "gagnees": 32,
-   "moyenne": 10.8,
+   "misesAuJeu": 58,
+   "gagnees": 35,
+   "moyenne": 11.6,
    "statut": "officiel"
   },
   "8478444": {
@@ -1712,9 +1712,9 @@
    "equipe": "NYI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 55,
-   "gagnees": 27,
-   "moyenne": 11.0,
+   "misesAuJeu": 59,
+   "gagnees": 28,
+   "moyenne": 11.8,
    "statut": "officiel"
   },
   "8478446": {
@@ -1762,9 +1762,9 @@
    "equipe": "WSH",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 8,
-   "gagnees": 2,
-   "moyenne": 1.6,
+   "misesAuJeu": 9,
+   "gagnees": 4,
+   "moyenne": 1.8,
    "statut": "officiel"
   },
   "8478472": {
@@ -2972,9 +2972,9 @@
    "equipe": "NYI",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 2,
-   "gagnees": 1,
-   "moyenne": 0.4,
+   "misesAuJeu": 6,
+   "gagnees": 2,
+   "moyenne": 1.2,
    "statut": "centre_aile"
   },
   "8481477": {
@@ -3272,9 +3272,9 @@
    "equipe": "WSH",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 14,
+   "misesAuJeu": 12,
    "gagnees": 7,
-   "moyenne": 2.8,
+   "moyenne": 2.4,
    "statut": "officiel"
   },
   "8481711": {
@@ -3462,9 +3462,9 @@
    "equipe": "WSH",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 40,
-   "gagnees": 22,
-   "moyenne": 8.0,
+   "misesAuJeu": 37,
+   "gagnees": 20,
+   "moyenne": 7.4,
    "statut": "officiel"
   },
   "8482089": {
@@ -3792,9 +3792,9 @@
    "equipe": "NYI",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 3,
+   "misesAuJeu": 5,
    "gagnees": 0,
-   "moyenne": 0.6,
+   "moyenne": 1.0,
    "statut": "officiel"
   },
   "8482518": {
@@ -4452,9 +4452,9 @@
    "equipe": "WSH",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 1,
-   "gagnees": 1,
-   "moyenne": 0.2,
+   "misesAuJeu": 0,
+   "gagnees": 0,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8483493": {
@@ -5322,9 +5322,9 @@
    "equipe": "WSH",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 49,
-   "gagnees": 25,
-   "moyenne": 9.8,
+   "misesAuJeu": 36,
+   "gagnees": 15,
+   "moyenne": 7.2,
    "statut": "ailier_centre"
   },
   "8485351": {
