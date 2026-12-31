@@ -12,9 +12,9 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 2,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.4,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8471214": {
@@ -192,9 +192,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 53,
+   "misesAuJeu": 49,
    "gagnees": 30,
-   "moyenne": 10.6,
+   "moyenne": 9.8,
    "statut": "officiel"
   },
   "8475170": {
@@ -272,9 +272,9 @@
    "equipe": "LAK",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 77,
-   "gagnees": 44,
-   "moyenne": 15.4,
+   "misesAuJeu": 78,
+   "gagnees": 43,
+   "moyenne": 15.6,
    "statut": "ailier_centre"
   },
   "8475314": {
@@ -312,9 +312,9 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 2,
-   "gagnees": 1,
-   "moyenne": 0.4,
+   "misesAuJeu": 1,
+   "gagnees": 0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8475722": {
@@ -672,9 +672,9 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 2,
+   "misesAuJeu": 0,
    "gagnees": 0,
-   "moyenne": 0.4,
+   "moyenne": 0.0,
    "statut": "officiel"
   },
   "8476474": {
@@ -762,9 +762,9 @@
    "equipe": "LAK",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 57,
-   "gagnees": 24,
-   "moyenne": 11.4,
+   "misesAuJeu": 49,
+   "gagnees": 22,
+   "moyenne": 9.8,
    "statut": "officiel"
   },
   "8476873": {
@@ -842,9 +842,9 @@
    "equipe": "SEA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 90,
-   "gagnees": 51,
-   "moyenne": 18.0,
+   "misesAuJeu": 98,
+   "gagnees": 57,
+   "moyenne": 19.6,
    "statut": "officiel"
   },
   "8476921": {
@@ -862,9 +862,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 65,
-   "gagnees": 38,
-   "moyenne": 13.0,
+   "misesAuJeu": 63,
+   "gagnees": 36,
+   "moyenne": 12.6,
    "statut": "officiel"
   },
   "8476927": {
@@ -872,9 +872,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 49,
-   "gagnees": 28,
-   "moyenne": 9.8,
+   "misesAuJeu": 46,
+   "gagnees": 25,
+   "moyenne": 9.2,
    "statut": "officiel"
   },
   "8476952": {
@@ -1012,9 +1012,9 @@
    "equipe": "TOR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 9,
+   "misesAuJeu": 6,
    "gagnees": 2,
-   "moyenne": 1.8,
+   "moyenne": 1.2,
    "statut": "officiel"
   },
   "8477429": {
@@ -1232,9 +1232,9 @@
    "equipe": "SEA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 34,
-   "gagnees": 17,
-   "moyenne": 6.8,
+   "misesAuJeu": 44,
+   "gagnees": 20,
+   "moyenne": 8.8,
    "statut": "officiel"
   },
   "8477933": {
@@ -1272,9 +1272,9 @@
    "equipe": "TOR",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 2,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8477940": {
@@ -1342,9 +1342,9 @@
    "equipe": "SEA",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 6,
-   "gagnees": 3,
-   "moyenne": 1.2,
+   "misesAuJeu": 4,
+   "gagnees": 2,
+   "moyenne": 0.8,
    "statut": "officiel"
   },
   "8477956": {
@@ -1362,9 +1362,9 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 26,
-   "gagnees": 15,
-   "moyenne": 5.2,
+   "misesAuJeu": 25,
+   "gagnees": 13,
+   "moyenne": 5.0,
    "statut": "ailier_centre"
   },
   "8477964": {
@@ -1472,9 +1472,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 0,
-   "gagnees": 0,
-   "moyenne": 0.0,
+   "misesAuJeu": 1,
+   "gagnees": 1,
+   "moyenne": 0.2,
    "statut": "centre_aile"
   },
   "8478104": {
@@ -1702,9 +1702,9 @@
    "equipe": "VAN",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 12,
-   "gagnees": 6,
-   "moyenne": 2.4,
+   "misesAuJeu": 10,
+   "gagnees": 4,
+   "moyenne": 2.0,
    "statut": "officiel"
   },
   "8478445": {
@@ -1743,7 +1743,7 @@
    "pos": "C",
    "matchs": 5,
    "misesAuJeu": 5,
-   "gagnees": 2,
+   "gagnees": 1,
    "moyenne": 1.0,
    "statut": "centre_aile"
   },
@@ -1972,9 +1972,9 @@
    "equipe": "TOR",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 86,
-   "gagnees": 46,
-   "moyenne": 17.2,
+   "misesAuJeu": 94,
+   "gagnees": 48,
+   "moyenne": 18.8,
    "statut": "officiel"
   },
   "8479336": {
@@ -2152,9 +2152,9 @@
    "equipe": "TOR",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 2,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.4,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8479525": {
@@ -2242,9 +2242,9 @@
    "equipe": "LAK",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 0,
-   "gagnees": 0,
-   "moyenne": 0.0,
+   "misesAuJeu": 1,
+   "gagnees": 1,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8479705": {
@@ -2631,7 +2631,7 @@
    "nom": "Trey Fix-Wolansky",
    "equipe": "VAN",
    "pos": "R",
-   "matchs": 1,
+   "matchs": 2,
    "misesAuJeu": 0,
    "gagnees": 0,
    "moyenne": 0.0,
@@ -2882,9 +2882,9 @@
    "equipe": "VAN",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 2,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.4,
    "statut": "centre_aile"
   },
   "8481028": {
@@ -2902,9 +2902,9 @@
    "equipe": "VAN",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 10,
-   "gagnees": 7,
-   "moyenne": 2.0,
+   "misesAuJeu": 9,
+   "gagnees": 6,
+   "moyenne": 1.8,
    "statut": "officiel"
   },
   "8481043": {
@@ -2952,9 +2952,9 @@
    "equipe": "VAN",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 30,
-   "gagnees": 10,
-   "moyenne": 6.0,
+   "misesAuJeu": 27,
+   "gagnees": 11,
+   "moyenne": 5.4,
    "statut": "officiel"
   },
   "8481186": {
@@ -3042,9 +3042,9 @@
    "equipe": "LAK",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 4,
-   "gagnees": 1,
-   "moyenne": 0.8,
+   "misesAuJeu": 9,
+   "gagnees": 3,
+   "moyenne": 1.8,
    "statut": "centre_aile"
   },
   "8481533": {
@@ -3452,9 +3452,9 @@
    "equipe": "VAN",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 67,
-   "gagnees": 31,
-   "moyenne": 13.4,
+   "misesAuJeu": 68,
+   "gagnees": 35,
+   "moyenne": 13.6,
    "statut": "officiel"
   },
   "8482088": {
@@ -3642,9 +3642,9 @@
    "equipe": "LAK",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 28,
-   "gagnees": 13,
-   "moyenne": 5.6,
+   "misesAuJeu": 38,
+   "gagnees": 16,
+   "moyenne": 7.6,
    "statut": "ailier_centre"
   },
   "8482157": {
@@ -3862,9 +3862,9 @@
    "equipe": "SEA",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 75,
-   "gagnees": 50,
-   "moyenne": 15.0,
+   "misesAuJeu": 69,
+   "gagnees": 42,
+   "moyenne": 13.8,
    "statut": "officiel"
   },
   "8482667": {
@@ -4302,9 +4302,9 @@
    "equipe": "SEA",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 1,
+   "misesAuJeu": 2,
    "gagnees": 0,
-   "moyenne": 0.2,
+   "moyenne": 0.4,
    "statut": "officiel"
   },
   "8483445": {
@@ -4482,9 +4482,9 @@
    "equipe": "VAN",
    "pos": "L",
    "matchs": 5,
-   "misesAuJeu": 0,
+   "misesAuJeu": 1,
    "gagnees": 0,
-   "moyenne": 0.0,
+   "moyenne": 0.2,
    "statut": "officiel"
   },
   "8483500": {
@@ -5012,9 +5012,9 @@
    "equipe": "SEA",
    "pos": "R",
    "matchs": 5,
-   "misesAuJeu": 42,
-   "gagnees": 14,
-   "moyenne": 8.4,
+   "misesAuJeu": 36,
+   "gagnees": 12,
+   "moyenne": 7.2,
    "statut": "ailier_centre"
   },
   "8484242": {
@@ -5102,9 +5102,9 @@
    "equipe": "VAN",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 99,
-   "gagnees": 58,
-   "moyenne": 19.8,
+   "misesAuJeu": 95,
+   "gagnees": 56,
+   "moyenne": 19.0,
    "statut": "officiel"
   },
   "8484471": {
@@ -5262,9 +5262,9 @@
    "equipe": "VAN",
    "pos": "C",
    "matchs": 5,
-   "misesAuJeu": 50,
+   "misesAuJeu": 47,
    "gagnees": 20,
-   "moyenne": 10.0,
+   "moyenne": 9.4,
    "statut": "officiel"
   },
   "8484911": {
